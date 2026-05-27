@@ -1,0 +1,4 @@
+PyQt5>=5.15
+Flask>=3.0
+waitress>=3.0
+pytest>=8.0
